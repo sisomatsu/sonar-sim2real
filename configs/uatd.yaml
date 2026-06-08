@@ -1,0 +1,8 @@
+path: /isaac-sim
+train: UATD_Training/images
+val: UATD_Test_1/images
+test: UATD_Test_2/images
+
+nc: 10
+names: ['cube', 'ball', 'cylinder', 'human body', 'tyre', 
+        'circle cage', 'square cage', 'metal bucket', 'plane', 'rov']
